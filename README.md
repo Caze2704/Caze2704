@@ -33,4 +33,5 @@ const dudu = {
 
 ### 📌 Projetos em destaque
 
-> 🔗 **[family-assist-API](https://github.com/Caze2704/family-assist-API)** — API REST multi-tenant para gestão familiar com autenticação e controle de acesso por perfis, desenvolvida com Node.js, Express, Sequelize e PostgreSQL.
+> 🔗 **[family-assist-API](https://github.com/Caze2704/family-assist-API)** — API REST multi-tenant para gestão familiar com autenticação e controle de acesso por perfis, desenvolvida com Node.js, Express, Sequelize e PostgreSQL. <br>
+> 🔗 **[fleet-delivery-API](https://github.com/Caze2704/fleet-delivery-API)** - API REST para gerenciamento de veículos e entregas em tempo real, construída com Node.js, Express, TypeScript, Sequelize e PostgreSQL.

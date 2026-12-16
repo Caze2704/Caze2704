@@ -47,6 +47,7 @@ Desenvolvedor Full-Stack com foco em arquitetura back-end e construção de APIs
 
 * 🔗 **[family-assist-API](https://github.com/Caze2704/family-assist-API)** — API REST multi-tenant para gestão familiar com autenticação JWT e controle de acesso por perfis, desenvolvida com Node.js, Express, Sequelize e PostgreSQL.
 * 🔗 **[fleet-delivery-API](https://github.com/Caze2704/fleet-delivery-API)** — API REST para gerenciamento de veículos e controle de entregas em tempo real com transações no banco de dados, construída com Node.js, Express, TypeScript, Sequelize e PostgreSQL.
+* 🔗 **[fleet-delivery-front](https://github.com/Caze2704/fleet-delivery-front)** - Interface web do sistema Fleet Delivery com dashboard de indicadores, cadastro de cargas e alocação de veículos, desenvolvida com React, TypeScript e Vite.
 
 ---
 

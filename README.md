@@ -48,6 +48,7 @@ Desenvolvedor Full-Stack com foco em arquitetura back-end e construção de APIs
 * 🔗 **[family-assist-API](https://github.com/Caze2704/family-assist-API)** — API REST multi-tenant para gestão familiar com autenticação JWT e controle de acesso por perfis, desenvolvida com Node.js, Express, Sequelize e PostgreSQL.
 * 🔗 **[fleet-delivery-API](https://github.com/Caze2704/fleet-delivery-API)** — API REST para gerenciamento de veículos e controle de entregas em tempo real com transações no banco de dados, construída com Node.js, Express, TypeScript, Sequelize e PostgreSQL.
 * 🔗 **[fleet-delivery-front](https://github.com/Caze2704/fleet-delivery-front)** - Interface web do sistema Fleet Delivery com dashboard de indicadores, cadastro de cargas e alocação de veículos, desenvolvida com React, TypeScript e Vite.
+* 🔗 **[WannaSee-API](https://github.com/Caze2704/WannaSee)** - API REST para gerenciar uma lista pessoal de mídias (filmes, séries e livros), permitindo cadastrar obras, filtrar por título, tipo e status e atualizar avaliações. Construída com Node.js, NestJS, TypeScript, TypeORM e PostgreSQL.
 
 ---
 
@@ -57,7 +58,7 @@ Desenvolvedor Full-Stack com foco em arquitetura back-end e construção de APIs
   <a href="https://www.linkedin.com/in/eduardo-duarte2704" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1e1629?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
-  <a href="mailto:ehdg2008@gmail.com">
+  <a href="mailto:eduardohduarte.dev@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-1e1629?style=for-the-badge&logo=gmail&logoColor=f92aad" alt="Gmail" />
   </a>
 </div>
